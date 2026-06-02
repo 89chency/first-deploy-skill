@@ -1,0 +1,23 @@
+{
+  "skill_name": "push-to-web",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我剛在 G:\\其他電腦\\我的電腦\\AI工作區\\route-maps-site 做完一個靜態 HTML 網站，幫我第一次部署到 Cloudflare Pages，子網域想用 route-maps-site.89chency.com。",
+      "expected_output": "觸發首次上線半自動部署流程，先做本地檢查與 GitHub 準備，再逐步導引 Cloudflare Pages。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "這個專案目前只有 route-maps.html 和 route-data.json，幫我整理成可以第一次上線到網站的最小結構。",
+      "expected_output": "觸發 skill，提示或協助整理成 index.html，並確認本地可預覽。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我要把本地完成的 HTML 網站第一次推到 89chency.com 子網域，但我一次只能做一個步驟。",
+      "expected_output": "觸發 skill，採一次一個動作的互動節奏，不一次丟出完整長流程。",
+      "files": []
+    }
+  ]
+}
